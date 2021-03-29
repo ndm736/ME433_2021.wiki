@@ -8,7 +8,7 @@ _(Subject to change)_
         * Join the ME433.Kitchen repo and [enter your recipe](https://github.com/ndm736/ME433_2021/wiki/HW1)
         * Reach Chapter 22 - DSP on Canvas and [practice some signal processing](https://github.com/ndm736/ME433_2021/wiki/HW2)
 
-2. ** Tuesday 4/6/2021**
+2. **Tuesday 4/6/2021**
     - **Due:**
         * Submit your git name on Canvas and add me as a collaborator to your repo
         * [Your recipe in the ME433 Kitchen](https://github.com/ndm736/ME433_2021/wiki/HW1)
