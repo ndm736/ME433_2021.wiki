@@ -16,22 +16,15 @@ _(Subject to change)_
     - **Assignment:**
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2021/wiki/HW3)
         * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2021/wiki/HW4)
+
+3. **Tuesday 4/13/2020**
+    - **Due:** 
+        * Make your [Lab Kit](https://github.com/ndm736/ME433_2021/wiki/HW3)
+        * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2021/wiki/HW4)
+    - **Assignment:**
+        * [UART to USB communication](https://github.com/ndm736/ME433_2021/wiki/HW5)
+        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2021/wiki/HW6)
 <!-- 
-2. **Thursday 4/9/2020**
-    - **Due:** 
-        * [Your recipe in the ME433 Kitchen](https://github.com/ndm736/ME433_2020/wiki/kitchen)
-    - **Lectures:**
-        * Recap on using [tools](https://youtu.be/fmvRN1_Uxqs)  
-        * Using a [voltage regulator](https://youtu.be/GofhFXlrIYo)  
-        * [Minimum connections](https://youtu.be/gS6Cm0DlSSo) for the PIC32MX170F256B
-        * [Programming](https://youtu.be/BltJe68UPAs) the PIC32MX170F256B
-    - **Assignment:** 
-        * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)  
-
-3. **Tuesday 4/14/2020**
-    - **Due:** 
-        * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2020/wiki/HW1)
-
 4. **Thursday 4/16/2020**
     - **Lectures:**
         * [Intro to digital communication](https://youtu.be/xhLmxxCgpP0)
