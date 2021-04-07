@@ -1,0 +1,18 @@
+Lab kit assembly
+
+If you are able to go to the Mechatronics Lab in Ford B100, you can assemble your own kit. This video shows where you can find the parts:
+[Lab kit assembly video](https://youtu.be/PuIgNijJ0EY)
+
+And here is a video unboxing the kit, double check that you have everything, if not let me know.
+[Lab kit unboxing video](youtube link here)
+
+Some of the parts need to be soldered. Here is a video demonstrating how to solder them:
+[Solder components for the lab kit](youtube video link here)
+
+A few components are still missing, and some more will need to be soldered, but not right away, so you can come back to the lab as needed.
+
+Here is a list of lab kit components, and where they came from:
+[ME433 Lab Kit Components 2021](google docs link here)
+
+**Make a folder in your repo called HW3 and upload a photo of you lab kit**
+
