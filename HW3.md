@@ -12,7 +12,7 @@ Some of the parts need to be soldered. Here is a video demonstrating how to sold
 A few components are still missing, and some more will need to be soldered, but not right away, so you can come back to the lab as needed.
 
 Here is a list of lab kit components, and where they came from:
-[ME433 Lab Kit Components 2021](google docs link here)
+[ME433 Lab Kit Components 2021](https://docs.google.com/spreadsheets/d/1F84tcNkymyTXcCzfPExPSyV7vwCrF6miZ2Q7mKrBw3o/edit?usp=sharing)
 
 **Make a folder in your repo called HW3 and upload a photo of you lab kit**
 
