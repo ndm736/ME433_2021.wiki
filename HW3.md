@@ -4,10 +4,10 @@ If you are able to go to the Mechatronics Lab in Ford B100, you can assemble you
 [Lab kit assembly video](https://youtu.be/PuIgNijJ0EY)
 
 And here is a video unboxing the kit, double check that you have everything, if not let me know.
-[Lab kit unboxing video](youtube link here)
+[Lab kit unboxing video](https://youtu.be/Hrn9hgtTpLw)
 
 Some of the parts need to be soldered. Here is a video demonstrating how to solder them:
-[Solder components for the lab kit](youtube video link here)
+[Solder components for the lab kit](https://youtu.be/Z7AyhDo_gN4)
 
 A few components are still missing, and some more will need to be soldered, but not right away, so you can come back to the lab as needed.
 
