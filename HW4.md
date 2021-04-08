@@ -1,4 +1,3 @@
-**not ready yet**
 
 There are three parts to this assignment. First, build and test the 3.3V regulator circuit. Second, build the minimum necessary connections for the PIC32MX170F256B. Third, write a short program to test the PIC circuit. Each section has **deliverables in bold**, these are the things that you need to turn in, and sometimes demo videos to record. Make a folder in your ME433 repo called HW4 and place all of the deliverables in it. On Canvas, submit a link to your HW4 folder, and any demo videos _(don't put the videos in your repo, just code and images)_.
 
