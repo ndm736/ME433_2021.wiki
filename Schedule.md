@@ -17,13 +17,75 @@ _(Subject to change)_
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2021/wiki/HW3)
         * Build and program a [PIC circuit](https://github.com/ndm736/ME433_2021/wiki/HW4)
 
-3. **Tuesday 4/13/2020**
+3. **Tuesday 4/13/2021**
     - **Due:** 
         * Make your [Lab Kit](https://github.com/ndm736/ME433_2021/wiki/HW3)
         * [Build and program a PIC32MX170F256B circuit](https://github.com/ndm736/ME433_2021/wiki/HW4)
+
+4. **Thursday 4/15/2021**
     - **Assignment:**
         * [UART to USB communication](https://github.com/ndm736/ME433_2021/wiki/HW5)
-        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2021/wiki/HW6)
+        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2021/wiki/HW6)
+
+5. **Tuesday 4/20/2021**
+    - **Due:** 
+        * [UART to USB communication](https://github.com/ndm736/ME433_2021/wiki/HW5)
+        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2021/wiki/HW6)
+    - **Assignment:**
+        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2021/wiki/HW7)
+        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW8)
+
+6. **Tuesday 4/27/2021**
+    - **Due:** 
+        * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2021/wiki/HW7)
+        * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW8)
+    - **Assignment:**
+        * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
+        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW10)
+
+7. **Tuesday 5/4/2021**
+    - **Due:** 
+        * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
+        * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW10)
+    - **Assignment:**
+        * [IMU](https://github.com/ndm736/ME433_2021/wiki/HW11)
+        * [I2S Speaker](https://github.com/ndm736/ME433_2020/wiki/HW12)
+
+8. **Tuesday 5/11/2021**
+    - **Due:** 
+        * [IMU](https://github.com/ndm736/ME433_2021/wiki/HW11)
+        * [I2S Speaker](https://github.com/ndm736/ME433_2020/wiki/HW12)
+    - **Assignment:**
+        * [I2S Mic and memory](https://github.com/ndm736/ME433_2021/wiki/HW13)
+        * [Cap touch](https://github.com/ndm736/ME433_2020/wiki/HW14)
+
+9. **Tuesday 5/18/2021**
+    - **Due:** 
+        * [I2S Mic and memory](https://github.com/ndm736/ME433_2021/wiki/HW13)
+        * [Cap touch](https://github.com/ndm736/ME433_2020/wiki/HW14)
+    - **Assignment:**
+        * [Servo](https://github.com/ndm736/ME433_2021/wiki/HW15)
+        * [H-bridge](https://github.com/ndm736/ME433_2020/wiki/HW16)
+
+10. **Tuesday 5/25/2021**
+    - **Due:** 
+        * [Servo](https://github.com/ndm736/ME433_2021/wiki/HW15)
+        * [H-bridge](https://github.com/ndm736/ME433_2020/wiki/HW16)
+    - **Assignment:**
+        * [Camera](https://github.com/ndm736/ME433_2021/wiki/HW17)
+
+10. **Tuesday 6/1/2021**
+    - **Due:** 
+        * [Camera](https://github.com/ndm736/ME433_2021/wiki/HW17)
+    - **Assignment:**
+        * [Tech Cup](https://github.com/ndm736/ME433_2021/wiki/HW18)
+
+11. **Tuesday 6/10/2021**
+    - **Due:** 
+        * [Tech Cup](https://github.com/ndm736/ME433_2021/wiki/HW18)
+        * **ALL ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**
+
+
 <!-- 
 4. **Thursday 4/16/2020**
     - **Lectures:**
