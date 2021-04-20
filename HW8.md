@@ -1,5 +1,9 @@
 **Not ready yet**
 
+[Intro to I2C video](https://youtu.be/t_cRklb0nw4)  
+
+[IO expander video](https://youtu.be/aSqQmRLFnd0)  
+
 The [MCP23017](https://www.microchip.com/wwwproducts/en/MCP23017) is a large DIP chip that gives you 16 more general purpose IO pins. It is controlled by I2C, which uses two pins, so the overall circuit would net gain 14 controllable pins. This is useful for a chip like the PIC32MX170F256B which doesn't have many pins to begin with.  
 
 The MCP23017 has 3 address pins, so you could have 8 of the chips on the same I2C bus. That would provide 128 pins, using only 2 from the PIC!  
