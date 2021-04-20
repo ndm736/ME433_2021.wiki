@@ -1,4 +1,3 @@
-**Not ready yet**
 
 [Intro to I2C video](https://youtu.be/t_cRklb0nw4)  
 
