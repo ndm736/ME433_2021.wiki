@@ -25,12 +25,11 @@ _(Subject to change)_
 4. **Thursday 4/15/2021**
     - **Assignment:**
         * [UART to USB communication](https://github.com/ndm736/ME433_2021/wiki/HW5)
-        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2021/wiki/HW6)
+        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2021/wiki/HW6) This can take a while, due in May.
 
 5. **Tuesday 4/20/2021**
     - **Due:** 
         * [UART to USB communication](https://github.com/ndm736/ME433_2021/wiki/HW5)
-        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2021/wiki/HW6)
     - **Assignment:**
         * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2021/wiki/HW7)
         * [Build the I2C IO expander](https://github.com/ndm736/ME433_2020/wiki/HW8)
@@ -45,6 +44,7 @@ _(Subject to change)_
 
 7. **Tuesday 5/4/2021**
     - **Due:** 
+        * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2021/wiki/HW6)
         * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2020/wiki/HW10)
     - **Assignment:**
