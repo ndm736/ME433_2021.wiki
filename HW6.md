@@ -19,9 +19,9 @@ We haven't covered some of the components that the PCB needs, so you'll have to 
 * Pololu 3.3V boost/buck regulator
 * [Micro USB connector](https://www.digikey.com/en/products/detail/amphenol-icc-fci/10118194-0001LF/2785389)
 * [Slide switch](https://cdn-shop.adafruit.com/datasheets/EG1218draw.pdf)
-* 3mm LED
+* 3mm LEDs
 * 1/4W resistors
-* 0.1uF and 10uF capcitors
+* 0.1uF and 10uF capacitors
 * Pushbuttons
 * [MPC23017](https://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf) IO expander
 * Adafruit CP2104 Friend
