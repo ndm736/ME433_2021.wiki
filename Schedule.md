@@ -80,7 +80,7 @@ _(Subject to change)_
     - **Assignment:**
         * [Tech Cup](https://github.com/ndm736/ME433_2021/wiki/HW18)
 
-11. **Tuesday 6/10/2021**
+11. **Thursday 6/10/2021**
     - **Due:** 
         * [Tech Cup](https://github.com/ndm736/ME433_2021/wiki/HW18)
         * **ALL ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**
