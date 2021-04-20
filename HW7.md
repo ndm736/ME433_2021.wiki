@@ -1,4 +1,3 @@
-**Not ready yet**
 
 [Intro to SPI video](https://youtu.be/bNL6Z6_2a0Y)  
 
