@@ -1,4 +1,3 @@
-**Not ready yet**
 
 Once you have designed and tested a circuit in a breadboard you should transfer it to a permanent, soldered solution to prevent wires from falling out. A PCB, or printed circuit board, is designed in software and ordered from a "board house". Depending on complexity, PCBs can be made for a few tens of dollars and delivered within a week (shipping is most of the cost!). I will order enough of the PCBs that I have designed so that you can use mine, but if you want you can order the PCB that you will design for your own, custom board.  
 
@@ -35,10 +34,10 @@ You can find part numbers and datasheets on the [Parts kit list](https://docs.go
 We will use the slide switch to change between the USB power source and a battery. The h-bridge will connect to 2 brushed DC gearmotors, and the IO expander can be used to add more components like LEDs and buttons. The camera uses a lot of pins, so the PIC will be able to use the display or the UART-USB converted, but not both at the same time.
 
 Here is my circuit diagram:
-![PIC32MX 2021 circuit diagram](git)
+![PIC32MX 2021 circuit diagram](https://github.com/ndm736/ME433_2021/blob/main/eagle/me433-2021-sch.png)
 
 Here is my board layout:
-![PIC32MX 2021 board layout](git)
+![PIC32MX 2021 board layout](https://github.com/ndm736/ME433_2021/blob/main/eagle/me433-2021-brd.png)
 
 Follow along with the following 3 videos to make your library, schematic, and board layout:
 
