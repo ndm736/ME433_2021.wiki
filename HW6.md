@@ -41,11 +41,11 @@ Here is my board layout:
 
 Follow along with the following 3 videos to make your library, schematic, and board layout:
 
-[Make an Eagle library](youtube)  
+[Make an Eagle library](https://youtu.be/yBeBbdB5kKs)  
 
-[Make an Eagle schematic](youtube)  
+[Make an Eagle schematic](https://youtu.be/8Z8a0uGpT6w)  
 
-[Make an Eagle board](youtube)  
+[Make an Eagle board](https://youtu.be/Z0DuaV06cbw)  
 
 **Make a folder called HW6 in your git repo and add your eagle files, including an image of the schematic and an image of the board layout. Submit a link to the folder in Canvas. If you want to order you board, message me so I can do a quick check before you place the order**
 
