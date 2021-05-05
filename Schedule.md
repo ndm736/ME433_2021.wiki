@@ -39,30 +39,28 @@ _(Subject to change)_
         * [Output waveforms using an SPI DAC](https://github.com/ndm736/ME433_2021/wiki/HW7)
         * [Build the I2C IO expander](https://github.com/ndm736/ME433_2021/wiki/HW8)
     - **Assignment:**
-        * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2021/wiki/HW10)
 
 7. **Tuesday 5/4/2021**
     - **Due:** 
         * [Design a PCB in Eagle](https://github.com/ndm736/ME433_2021/wiki/HW6)
-        * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
         * [Set the color of 4 LEDs](https://github.com/ndm736/ME433_2021/wiki/HW10)
     - **Assignment:**
+        * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
         * [IMU](https://github.com/ndm736/ME433_2021/wiki/HW11)
-        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW12)
 
 8. **Tuesday 5/11/2021**
     - **Due:** 
+        * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
         * [IMU](https://github.com/ndm736/ME433_2021/wiki/HW11)
-        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW12)
     - **Assignment:**
+        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW12)
         * [I2S Mic and memory](https://github.com/ndm736/ME433_2021/wiki/HW13)
-        * [Cap touch](https://github.com/ndm736/ME433_2021/wiki/HW14)
 
 9. **Tuesday 5/18/2021**
     - **Due:** 
+        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW12)
         * [I2S Mic and memory](https://github.com/ndm736/ME433_2021/wiki/HW13)
-        * [Cap touch](https://github.com/ndm736/ME433_2021/wiki/HW14)
     - **Assignment:**
         * [Servo](https://github.com/ndm736/ME433_2021/wiki/HW15)
         * [H-bridge](https://github.com/ndm736/ME433_2021/wiki/HW16)
