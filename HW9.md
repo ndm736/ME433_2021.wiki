@@ -1,5 +1,3 @@
-** Not ready yet**
-
 [For reference, a display video from 2020, a single color OLED display](https://youtu.be/F6LFSSA6TWw)  
 
 [Display video for 2021, a full color IPS display](https://youtu.be/uMY8naZ_bUg) 
