@@ -12,7 +12,7 @@ We will use a [240 x 240 pixel IPS LCD](https://www.aliexpress.com/item/32959344
 
 The LCD has a built in controller, a ST7789. With the highest color depth resolution (2 bytes per color), it takes 240 x 240 x 2 = 115200 bytes of data to fill the screen! That's a lot of memory. We will not be able to "double buffer" our screen, so you have to tell the screen the color of a pixel as you calculate it.
 
-The files ST7789.c and ST7789.h contain functions that:
+The [ST7789 folder](https://github.com/ndm736/ME433_2021/tree/main/st7789) contains updated SPI files, and ST7789.c and ST7789.h with functions that:
 * initialize SPI and the associated pins
 * initialize the LCD 
 * write a color to a single pixel at the location (x,y), where (0,0) is the top-left of the screen.
