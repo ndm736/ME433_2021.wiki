@@ -54,13 +54,15 @@ _(Subject to change)_
         * [ST7789 Display](https://github.com/ndm736/ME433_2021/wiki/HW9)
         * [IMU](https://github.com/ndm736/ME433_2021/wiki/HW11)
     - **Assignment:**
-        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW12)
-        * [I2S Mic and memory](https://github.com/ndm736/ME433_2021/wiki/HW13)
+        * [External Memory](https://github.com/ndm736/ME433_2021/wiki/HW12)
+        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW13)
+        * [I2S Mic](https://github.com/ndm736/ME433_2021/wiki/HW14)
 
 9. **Tuesday 5/18/2021**
     - **Due:** 
-        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW12)
-        * [I2S Mic and memory](https://github.com/ndm736/ME433_2021/wiki/HW13)
+        * [External Memory](https://github.com/ndm736/ME433_2021/wiki/HW12)
+        * [I2S Speaker](https://github.com/ndm736/ME433_2021/wiki/HW13)
+        * [I2S Mic](https://github.com/ndm736/ME433_2021/wiki/HW14)
     - **Assignment:**
         * [Servo](https://github.com/ndm736/ME433_2021/wiki/HW15)
         * [H-bridge](https://github.com/ndm736/ME433_2021/wiki/HW16)
