@@ -1,5 +1,9 @@
 ** Not ready yet**
 
+[For reference, a display video from 2020, a single color OLED display](https://youtu.be/F6LFSSA6TWw)  
+
+[Display video for 2021, a full color IPS display](youtube) 
+
 In ME333 we interfaced to a simple 16x2 character display with the NU32, using something like [this LCD from Sparkfun.](https://www.sparkfun.com/products/255) This type of display typically uses parallel communication, requiring lots of pins. The PIC32MX170 is lacking in pins, so we'll use a display that uses SPI without CS (2 pins + 1 data control pin) and get a larger area to write to as well.  
 
 An LCD is a two dimensional array of pixels used to display data. Each pixel has three little screens, tinting the light that passes through them red, green, and blue. A white backlight behind all of the pixels passes through the screens, creating the color you see. 
