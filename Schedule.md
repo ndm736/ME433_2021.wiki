@@ -64,3 +64,6 @@ _(Subject to change)_
         * **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**
 
 **Git content and Canvas demo videos are due by Thursday, June 10, at 5pm.**  
+
+10. **Finals week and summer 2021**
+    - [Tech Cup 2021](https://github.com/ndm736/ME433_2021/wiki/tech_cup_2021)
