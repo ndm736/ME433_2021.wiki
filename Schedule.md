@@ -60,7 +60,7 @@ _(Subject to change)_
         * [Soldering and Camera](https://github.com/ndm736/ME433_2021/wiki/HW15)
         * [Tech Cup Prep](https://github.com/ndm736/ME433_2021/wiki/HW16)
 
-9. **Thursday 6/10/2021**
+9. **Thursday 6/10/2021** 
         * **ASSIGNMENTS DUE ON GIT AND CANVAS BY 5PM**
 
 **Git content and Canvas demo videos are due by Thursday, June 10, at 5pm.**  
